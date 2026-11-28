@@ -5,7 +5,7 @@ import seaborn as sns
 from scipy.stats import pearsonr, spearmanr
 from sklearn.preprocessing import OneHotEncoder
 
-file_path = r'D:\AD\lab4\auto-mpg.data'
+file_path = r'data/auto-mpg.data'
 column_names = ['mpg', 'cylinders', 'displacement', 'horsepower', 'weight',
                 'acceleration', 'model_year', 'origin', 'car_name']
 df = pd.read_csv(file_path, header=None, names=column_names,

@@ -133,7 +133,7 @@ def task5_numpy(np_data, df_clean):
     return result
 
 def main():
-    file_path = r'D:\AD\lab4\household_power_consumption.txt'  
+    file_path = r'data/household_power_consumption.txt'  
 
     try:
         df_clean, np_data = load_and_prepare_data(file_path)
